@@ -8,8 +8,8 @@ void main() {
 const Color kGreen = Color(0xFF4CAF50);      // Green header (Login, Dashboard)
 const Color kCyan = Color(0xFF00BCD4);       // Cyan header (Add Item, Inventory, Profile)
 const Color kRed = Color(0xFFF44336);        // Red Delete button
-const Color kGrayCard = Color(0xFFE0E0E0);   // Gray item cards
-const Color kBg = Color(0xFFFFFFFF);
+const Color kGrayCard = Color(0xFFFFFFFF);   // white item cards
+const Color kBg = Color(0xFFF1FAF2);
 const Color kText = Color(0xFF212121);
 const Color kTextLight = Color(0xFF757575);
 
